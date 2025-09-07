@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/BikshalaSandeep/Calculator-App/static/css/main.25818e15.css",
+    "main.js": "/BikshalaSandeep/Calculator-App/static/js/main.11b9af95.js",
+    "index.html": "/BikshalaSandeep/Calculator-App/index.html",
+    "main.25818e15.css.map": "/BikshalaSandeep/Calculator-App/static/css/main.25818e15.css.map",
+    "main.11b9af95.js.map": "/BikshalaSandeep/Calculator-App/static/js/main.11b9af95.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.25818e15.css",
+    "static/js/main.11b9af95.js"
+  ]
+}
